@@ -1,0 +1,13 @@
+# Ignore data and results
+data/
+result_img/
+
+# Ignore Python cache and weights
+__pycache__/
+*.pyc
+best_model.pth
+
+# Ignore local environment folders
+venv/
+.env
+endOO/
